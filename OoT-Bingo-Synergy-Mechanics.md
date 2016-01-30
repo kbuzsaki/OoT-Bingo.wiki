@@ -1,0 +1,1 @@
+This will be an explanation of how to change synergy mechanics in v9.
