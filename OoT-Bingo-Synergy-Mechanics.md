@@ -7,8 +7,9 @@ feel free to skip ahead to the "[Proposed v9 Synergy Mechanics](#proposed-v9-syn
 section.
 
 Even if you are familiar with the synergy mechanics, you might be interested in my charts
-on the [most overrepresented goals](#top-5-most-overrepresented-goals) and the
-[most underrepresented goals](#top-5-most-underrepresented-goals).
+on the [most overrepresented goals](#top-5-most-overrepresented-goals), the
+[most underrepresented goals](#top-5-most-underrepresented-goals), and the
+[relationship between synergy conflicts and frequency](#reletionship-between-synergy-and-frequency).
 
 ## Existing Synergy Mechanics
 
@@ -77,6 +78,14 @@ and top 5 most underrepresented goals:
 | Blue Potion                       | zl, atrade                         | 33          |
 | At least 4 songs                  | zl, songs, atrade                  | 39          |
 | Get to the end of the Light Trial | zl, ganon, strength                | 42          |
+
+##### Relationship Between Synergy and Frequency
+
+[Here's the full spreadsheet of data used for the charts above.](https://goo.gl/aFzJ9Y)
+
+In particular, here's a graph showing the general trend:
+
+Technically, the data fits a polynomial curve a bit better, so here's a showing that:
 
 #### v9 Work
 
