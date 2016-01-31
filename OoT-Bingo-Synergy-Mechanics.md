@@ -9,7 +9,7 @@ section.
 Even if you are familiar with the synergy mechanics, you might be interested in my charts
 on the [most overrepresented goals](#top-5-most-overrepresented-goals), the
 [most underrepresented goals](#top-5-most-underrepresented-goals), and the
-[relationship between synergy conflicts and frequency](#reletionship-between-synergy-and-frequency).
+[relationship between synergy conflicts and frequency](#relationship-between-synergy-and-frequency).
 
 ## Existing Synergy Mechanics
 
@@ -17,7 +17,7 @@ Here's how synergy has been implemented in the v8 generator and initial work on 
 
 #### v8.x Synergy Mechanics
 
-Goals have a list of synergy `types` or "categories" that they fall into. After filling in goals
+Goals have a list of synergy "types" or "categories" that they fall into. After filling in goals
 in a row, the generator checks to see if the goals in that row share a synergy type. If they do,
 the generator knows that the row will be significantly faster than the intended length of the
 row and aborts.
@@ -25,7 +25,7 @@ row and aborts.
 In v8.x, aborting due to synergy will cause the generator to try to swap out one of the goals
 in the row with a different goal of the same difficulty that doesn't have a synergy conflict.
 If that fails, the generator will continue searching for a replacement goal looking at the
-goals 1 difficulty higher. Eventually if too much of this "spill" occurrs, the entire card will
+goals 1 difficulty higher. Eventually if too much of this "spill" occurs, the entire card will
 be aborted and the generator will start over.
 
 #### Problems with v8.x Synergy
@@ -36,7 +36,6 @@ goal synergy are a bit heavy handed.
 
 By preventing any significant synergy between goals, the generator avoids creating cards that
 might otherwise be balanced because it can't effectively determine whether they're balanced.
-
 Many goals that have significant synergy with too many other goals never show up on cards because
 they're always booted out in favor of less synergistic goals.
 
@@ -45,7 +44,7 @@ and top 5 most underrepresented goals:
 
 ##### Top 5 Most Overrepresented Goals
 
-| Goal                                    | # Occurences         | % Overrepresented |
+| Goal                                    | # Occurrences         | % Overrepresented |
 | --------------------------------------- | -------------------- | ----------------- |
 | Beat Jabu-Jabu's Belly                  | 2958 (1183 expected) | 150%              |
 | Defeat all Lizalfos in Dodongo's Cavern | 3922 (1630 expected) | 141%              |
@@ -63,7 +62,7 @@ and top 5 most underrepresented goals:
 
 ##### Top 5 Most Underrepresented Goals
 
-| Goal                              | # Occurences        | % Underrepresented |
+| Goal                              | # Occurrences        | % Underrepresented |
 | --------------------------------- | ------------------- | ------------------ |
 | Water Medallion                   | 54 (1139 expected)  | 95%                |
 | Forest Medallion                  | 61 (1010 expected)  | 94%                |
@@ -81,15 +80,15 @@ and top 5 most underrepresented goals:
 
 ##### Relationship Between Synergy and Frequency
 
-[Here's the full spreadsheet of data used for the charts above.](https://goo.gl/aFzJ9Y)
-
 In particular, here's a graph showing the general trend:
 
-![Ratio of Expected to Actual Occurrences, Compared to Synergy Conflicts](http://i.imgur.com/LEYSsjL.png)
+![Ratio of Expected to Actual Occurrences, Compared to Synergy Conflicts](http://i.imgur.com/bGLFZqx.png)
 
 Technically, the data fits a polynomial curve a bit better, so here's a showing that:
 
 ![Percentage Over/Under Represented, Compared to Synergy Conflicts](http://i.imgur.com/lCO5gkK.png)
+
+If you're interested, [here's the full spreadsheet of data used for the charts above.](https://goo.gl/aFzJ9Y)
 
 #### v9 Work
 
