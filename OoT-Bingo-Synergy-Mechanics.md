@@ -50,7 +50,13 @@ and top 5 most underrepresented goals:
 
 ##### Top 5 Most Underrepresented Goals
 
-todo
+| Goal                              | # Occurences        | % Underrepresented |
+| --------------------------------- | ------------------- | ------------------ |
+| Water Medallion                   | 54 (1025 expected)  | 95%                |
+| Forest Medallion                  | 61 (927 expected)   | 94%                |
+| Blue Potion                       | 162 (1229 expected) | 88%                |
+| At least 4 songs                  | 164 (1229 expected) | 88%                |
+| Get to the end of the Light Trial | 187 (1065 expected) | 84%                |
 
 #### v9 Work
 
