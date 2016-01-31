@@ -1,1 +1,40 @@
-This will be an explanation of how to change synergy mechanics in v9.
+## Motivation
+
+For the first part of this page I'm going to explain how synergy between goals is handled in
+the v8.x generator, the problems with the v8.x synergy management, and the attempts made to fix
+it in the initial v9 work. If you already know the mechanics here or simply aren't interested,
+feel free to skip ahead to the "[Proposed v9 Synergy Mechanics](#proposed-v9-synergy-mechanics)"
+section.
+
+## Existing Synergy Mechanics
+
+Here's how synergy has been implemented in the v8 generator and initial work on the v9 generator:
+
+#### v8.x Synergy Mechanics
+
+Goals have a list of synergy `types` or "categories" that they fall into. After filling in goals
+in a row, the generator checks to see if the goals in that row share a synergy type. If they do,
+the generator knows that the row will be significantly faster than the intended length of the
+row and aborts.
+
+In v8.x, aborting due to synergy will cause the generator to try to swap out one of the goals
+in the row with a different goal of the same difficulty that doesn't have a synergy conflict.
+If that fails, the generator will continue searching for a replacement goal looking at the
+goals 1 difficulty higher. Eventually if too much of this "spill" occurrs, the entire card will
+be aborted and the generator will start over.
+
+#### Problems with v8.x Synergy
+
+The synergy handling mechanism used for v8.x is relatively effective at preventing rows from
+having too much synergy and becoming unbalanced, but the measures that it takes to avoid having
+goal synergy are a bit heavy handed.
+
+By preventing any significant synergy between goals, the generator avoids creating cards that
+might otherwise be balanced because it can't effectively determine whether they're balanced.
+
+Many goals that have significant synergy with too many other goals never show up on cards because
+they're always booted out in favor of less synergistic goals.
+
+#### v9 Work
+
+## Proposed v9 Synergy Mechanics
