@@ -85,7 +85,11 @@ and top 5 most underrepresented goals:
 
 In particular, here's a graph showing the general trend:
 
+![Ratio of Expected to Actual Occurrences, Compared to Synergy Conflicts](http://i.imgur.com/LEYSsjL.png)
+
 Technically, the data fits a polynomial curve a bit better, so here's a showing that:
+
+![Percentage Over/Under Represented, Compared to Synergy Conflicts](http://i.imgur.com/lCO5gkK.png)
 
 #### v9 Work
 
