@@ -6,6 +6,10 @@ it in the initial v9 work. If you already know the mechanics here or simply aren
 feel free to skip ahead to the "[Proposed v9 Synergy Mechanics](#proposed-v9-synergy-mechanics)"
 section.
 
+Even if you are familiar with the synergy mechanics, you might be interested in my charts
+on the [most overrepresented goals](#top-5-most-overrepresented-goals) and the
+[most underrepresented goals](#top-5-most-underrepresented-goals).
+
 ## Existing Synergy Mechanics
 
 Here's how synergy has been implemented in the v8 generator and initial work on the v9 generator:
