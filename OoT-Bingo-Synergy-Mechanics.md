@@ -35,6 +35,23 @@ might otherwise be balanced because it can't effectively determine whether they'
 Many goals that have significant synergy with too many other goals never show up on cards because
 they're always booted out in favor of less synergistic goals.
 
+To illustrate this, I generated 10000 random cards and made lists of the top 5 most overrepresented
+and top 5 most underrepresented goals:
+
+##### Top 5 Most Overrepresented Goals
+
+| Goal                                    | # Occurences         | % Overrepresented |
+| --------------------------------------- | -------------------- | ----------------- |
+| Beat Jabu-Jabu's Belly                  | 2958 (1065 expected) | 150%              |
+| Defeat all Lizalfos in Dodongo's Cavern | 3922 (1297 expected) | 140%              |
+| Bullet Bag (40)                         | 2735 (1096 expected) | 122%              |
+| All 8 Death Mountain area Skulltulas    | 3879 (1536 expected) | 121%              |
+| Forest Temple Boss Key                  | 2879 (1143 expected) | 116%              |
+
+##### Top 5 Most Underrepresented Goals
+
+todo
+
 #### v9 Work
 
 ## Proposed v9 Synergy Mechanics
