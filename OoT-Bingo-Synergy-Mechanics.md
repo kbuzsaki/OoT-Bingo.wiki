@@ -52,6 +52,14 @@ and top 5 most underrepresented goals:
 | All 8 Death Mountain area Skulltulas    | 3879 (1536 expected) | 121%              |
 | Forest Temple Boss Key                  | 2879 (1143 expected) | 116%              |
 
+| Goal                                    | Synergies                  | # Conflicts |
+| --------------------------------------- | -------------------------- | ----------- |
+| Beat Jabu-Jabu's Belly                  | jabu                       | 7           |
+| Defeat all Lizalfos in Dodongo's Cavern | dc                         | 6           |
+| Bullet Bag (40)                         | deku, bulletbag            | 14          |
+| All 8 Death Mountain area Skulltulas    | dmc                        | 6           |
+| Forest Temple Boss Key                  | claimcheck, quiver, forest | 30          |
+
 ##### Top 5 Most Underrepresented Goals
 
 | Goal                              | # Occurences        | % Underrepresented |
@@ -61,6 +69,14 @@ and top 5 most underrepresented goals:
 | Blue Potion                       | 162 (1229 expected) | 88%                |
 | At least 4 songs                  | 164 (1229 expected) | 88%                |
 | Get to the end of the Light Trial | 187 (1065 expected) | 84%                |
+
+| Goal                              | Synergies                          | # Conflicts |
+| --------------------------------- | ---------------------------------- | ----------- |
+| Water Medallion                   | zl, lightarrow, water, atrade      | 59          |
+| Forest Medallion                  | zl, pg, atrade, lightarrow, forest | 68          |
+| Blue Potion                       | zl, atrade                         | 42          |
+| At least 4 songs                  | zl, songs, atrade                  | 47          |
+| Get to the end of the Light Trial | zl, ganon, strength                | 50          |
 
 #### v9 Work
 
