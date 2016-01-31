@@ -46,37 +46,37 @@ and top 5 most underrepresented goals:
 
 | Goal                                    | # Occurences         | % Overrepresented |
 | --------------------------------------- | -------------------- | ----------------- |
-| Beat Jabu-Jabu's Belly                  | 2958 (1065 expected) | 150%              |
-| Defeat all Lizalfos in Dodongo's Cavern | 3922 (1297 expected) | 140%              |
-| Bullet Bag (40)                         | 2735 (1096 expected) | 122%              |
-| All 8 Death Mountain area Skulltulas    | 3879 (1536 expected) | 121%              |
-| Forest Temple Boss Key                  | 2879 (1143 expected) | 116%              |
+| Beat Jabu-Jabu's Belly                  | 2958 (1183 expected) | 150%              |
+| Defeat all Lizalfos in Dodongo's Cavern | 3922 (1630 expected) | 141%              |
+| Bullet Bag (40)                         | 2735 (1233 expected) | 122%              |
+| All 8 Death Mountain area Skulltulas    | 3879 (1755 expected) | 121%              |
+| Forest Temple Boss Key                  | 2879 (1339 expected) | 116%              |
 
 | Goal                                    | Synergies                  | # Conflicts |
 | --------------------------------------- | -------------------------- | ----------- |
-| Beat Jabu-Jabu's Belly                  | jabu                       | 7           |
+| Beat Jabu-Jabu's Belly                  | jabu                       | 13          |
 | Defeat all Lizalfos in Dodongo's Cavern | dc                         | 6           |
-| Bullet Bag (40)                         | deku, bulletbag            | 14          |
-| All 8 Death Mountain area Skulltulas    | dmc                        | 6           |
-| Forest Temple Boss Key                  | claimcheck, quiver, forest | 30          |
+| Bullet Bag (40)                         | deku, bulletbag            | 12          |
+| All 8 Death Mountain area Skulltulas    | dmc                        | 11          |
+| Forest Temple Boss Key                  | claimcheck, quiver, forest | 25          |
 
 ##### Top 5 Most Underrepresented Goals
 
 | Goal                              | # Occurences        | % Underrepresented |
 | --------------------------------- | ------------------- | ------------------ |
-| Water Medallion                   | 54 (1025 expected)  | 95%                |
-| Forest Medallion                  | 61 (927 expected)   | 94%                |
-| Blue Potion                       | 162 (1229 expected) | 88%                |
-| At least 4 songs                  | 164 (1229 expected) | 88%                |
-| Get to the end of the Light Trial | 187 (1065 expected) | 84%                |
+| Water Medallion                   | 54 (1139 expected)  | 95%                |
+| Forest Medallion                  | 61 (1010 expected)  | 94%                |
+| Blue Potion                       | 162 (1405 expected) | 88%                |
+| At least 4 songs                  | 164 (1405 expected) | 88%                |
+| Get to the end of the Light Trial | 187 (1183 expected) | 84%                |
 
 | Goal                              | Synergies                          | # Conflicts |
 | --------------------------------- | ---------------------------------- | ----------- |
-| Water Medallion                   | zl, lightarrow, water, atrade      | 59          |
-| Forest Medallion                  | zl, pg, atrade, lightarrow, forest | 68          |
-| Blue Potion                       | zl, atrade                         | 42          |
-| At least 4 songs                  | zl, songs, atrade                  | 47          |
-| Get to the end of the Light Trial | zl, ganon, strength                | 50          |
+| Water Medallion                   | zl, lightarrow, water, atrade      | 47          |
+| Forest Medallion                  | zl, pg, atrade, lightarrow, forest | 54          |
+| Blue Potion                       | zl, atrade                         | 33          |
+| At least 4 songs                  | zl, songs, atrade                  | 39          |
+| Get to the end of the Light Trial | zl, ganon, strength                | 42          |
 
 #### v9 Work
 
