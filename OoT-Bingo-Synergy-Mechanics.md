@@ -39,8 +39,9 @@ might otherwise be balanced because it can't effectively determine whether they'
 Many goals that have significant synergy with too many other goals never show up on cards because
 they're always booted out in favor of less synergistic goals.
 
-To illustrate this, I generated 10000 random cards and made lists of the top 5 most overrepresented
-and top 5 most underrepresented goals:
+To illustrate this, I generated 10000 random cards and compared how often each goal showed up
+with how often we would expect the goal to show up if there were no synergy conflicts. Then
+I made lists of the top 5 most overrepresented and top 5 most underrepresented goals:
 
 ##### Top 5 Most Overrepresented Goals
 
@@ -80,11 +81,21 @@ and top 5 most underrepresented goals:
 
 ##### Relationship Between Synergy and Frequency
 
-In particular, here's a graph showing the general trend:
+You can see a bit of a trend in the charts above. The goals with more representation than expected
+tend to have fewer synergy types and synergy conflicts, while the goals with less representation
+than expected tend to have more synergy types and conflicts. In particular, the Zelda's Lullaby and
+Adult Trading Quest synergy types seem to have a lot of conflicts.
+
+Here's a graph showing the general trend, where the vertical axis is how many synergy conflicts
+a goal has and the vertical axis is the ratio of its actual occurrences to its expected occurrences
+(further right means more occurrences than expected):
 
 ![Ratio of Expected to Actual Occurrences, Compared to Synergy Conflicts](http://i.imgur.com/bGLFZqx.png)
 
-Technically, the data fits a polynomial curve a bit better, so here's a showing that:
+You can see a definite inverse relationship between how many synergy conflicts a goal has and how
+much representation it gets on the cards. The data fits a curve a bit better than a line, so here's
+another graph with a curve of best fit that also sets the Y-axis to be "proportional representation"--
+the point at which we see a goal as much as we would expect from randomness.
 
 ![Percentage Over/Under Represented, Compared to Synergy Conflicts](http://i.imgur.com/lCO5gkK.png)
 
