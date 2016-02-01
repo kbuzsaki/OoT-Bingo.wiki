@@ -103,4 +103,28 @@ If you're interested, [here's the full spreadsheet of data used for the charts a
 
 #### v9 Work
 
+With this knowledge in mind, a clear goal of the v9 generator is to improve the variety in goal
+occurrences by reducing the effect that synergies have on goal frequency. Producing balanced
+cards is important, but the existing synergy mechanics hamstring the generator's ability to produce
+diverse cards.
+
+In order to accomplish this, the generator has to be able to judge the effects of goal synergy
+without resorting to immediately booting any goals that are too similar. It's okay for there to be
+synergy between goals as long as the effective time saved from synergy is similar between all of the
+rows.
+
+Here's an example of Gombill's prototype for how to fix this. The types on the "At least 8 songs" goal
+(difficulty 14) were converted from:
+
+    types: ["songs", "atrade", "zl"],
+    subtypes: ["child2"],
+
+to
+
+    types: { "songs": 10, "zl": 6 },
+    subtypes: { "child2": 2 },
+
+Instead of just a list of synergy types, the goal now has an associated "time save" for each type that
+quantifies how much synergy there is between it and a goal that shares its type.
+
 ## Proposed v9 Synergy Mechanics
