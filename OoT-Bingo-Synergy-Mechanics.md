@@ -125,6 +125,8 @@ to
     subtypes: { "hearts": 2 }
 
 Instead of just a list of synergy types, the goal now has an associated "time save" for each type that
-quantifies how much synergy there is between it and a goal that shares its type.
+quantifies how much synergy there is between it and a goal that shares its type. Using this, the
+generator can approximate how difficult and long a row is even if the goals share significant
+synergy.
 
 ## Proposed v9 Synergy Mechanics
