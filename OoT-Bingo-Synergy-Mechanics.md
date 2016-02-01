@@ -113,16 +113,16 @@ without resorting to immediately booting any goals that are too similar. It's ok
 synergy between goals as long as the effective time saved from synergy is similar between all of the
 rows.
 
-Here's an example of Gombill's prototype for how to fix this. The types on the "At least 8 songs" goal
-(difficulty 14) were converted from:
+Here's an example of Gombill's prototype for how to fix this. The types on the "Forest Medallion" goal
+(difficulty 11) were converted from:
 
-    types: ["songs", "atrade", "zl"],
-    subtypes: ["child2"],
+    types: ["forest", "lightarrow", "atrade", "zl", "pg"],
+    subtypes: ["hearts"]
 
 to
 
-    types: { "songs": 10, "zl": 6 },
-    subtypes: { "child2": 2 },
+    types: { "forest": 4, "lightarrow": 6, "atrade": 6, "zl": 6, "pg": 4 },
+    subtypes: { "hearts": 2 }
 
 Instead of just a list of synergy types, the goal now has an associated "time save" for each type that
 quantifies how much synergy there is between it and a goal that shares its type.
