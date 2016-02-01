@@ -130,3 +130,19 @@ generator can approximate how difficult and long a row is even if the goals shar
 synergy.
 
 ## Proposed v9 Synergy Mechanics
+
+I think that Gombill's approach to quantifying how much time save synergy has is the right one.
+
+In fact, I think we should take it a step further and define two kinds of synergy:
+
+"**Goal** Synergy" and "**Row** Synergy"
+
+"Goal Synergy" is the kind of synergy that we've tracked so far. It's a synergy between *any* two or
+more goals and you only need those goals to benefit from it. An example might be the synergy between
+"7 Maps" and "Map & Compass in Forest Temple".
+
+"Row Synergy" is a different kind of synergy that only works when *all* of the goals in a row have
+the synergy type. An example might be a row that contains only goals that can be completed as child
+or only goals that don't require a bottle. This kind of synergy was partially tracked before in order
+to prevent all-child rows from showing up on normal bingo boards, but otherwise hasn't been explored
+much.
