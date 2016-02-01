@@ -135,7 +135,7 @@ I think that Gombill's approach to quantifying how much time save synergy has is
 
 In fact, I think we should take it a step further and define two kinds of synergy:
 
-"**Goal** Synergy" and "**Row** Synergy"
+**Goal** Synergy and **Row** Synergy
 
 "Goal Synergy" is the kind of synergy that we've tracked so far. It's a synergy between *any* two or
 more goals and you only need those goals to benefit from it. An example might be the synergy between
